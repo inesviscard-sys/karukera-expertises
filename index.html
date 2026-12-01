@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karukera Studio - Projet d'étude</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- LE MENU -->
+  <header class="entete">
+    <div class="logo">
+      <a href="#accueil">KARUKERA<br><span>STUDIO</span></a>
+    </div>
+    
+    <button class="menu-burger" id="menu-burger" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#expertises">Expertises</a></li>
+        <li><a href="#formats">Formats</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact" class="btn-travail">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1. HERO (Bannière d'accueil avec ta photo) -->
+  <section class="hero" id="accueil">
+    <div class="hero-contenu">
+      <p class="sur-titre">Introduction · Studio</p>
+      <h1>Un studio pensé<br>pour produire autrement.</h1>
+      <p class="hero-texte">
+        Chez Karukera Studio, nous mettons à disposition un véritable environnement de production, conçu pour accueillir, fabriquer et sublimer vos contenus.
+      </p>
+      <a href="#expertises" class="btn-hero">Découvrir nos expertises</a>
+    </div>
+  </section>
+
+  
+  <!-- 2. INTRODUCTION -->
+  <section class="intro-section">
+    <div class="conteneur">
+      <p class="sur-titre">Notre valeur ajoutée</p>
+      <h2>Un plateau,<br>plusieurs possibilités.</h2>
+      <p class="texte-grand">
+        Karukera Studio vous permet de produire dans un cadre professionnel, adaptable et prêt à tourner. Grâce à la virtual production et à notre studio fonds vert de 44 m², nous créons des environnements visuels sur mesure.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. EXPERTISES (Grille ergonomique) -->
+  <section class="expertises" id="expertises">
+    <div class="conteneur">
+      <div class="entete-section">
+        <p class="sur-titre">Expertises · 06 métiers</p>
+        <h2>Nos expertises.</h2>
+      </div>
+
+      <div class="grille-cartes">
+        <!-- Carte 1 -->
+        <article class="carte">
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?q=80&w=800&auto=format&fit=crop" alt="Caméra de production" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Production audiovisuelle</h3>
+            <p>Films institutionnels, contenus de marque, clips et captations.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+        
+        <!-- Carte 2 (Image virtual.jpg) -->
+        <article class="carte">
+          <img src="virtual.jpg" alt="Plateau de Virtual Production" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Virtual Production</h3>
+            <p>Décors numériques en direct et production immersive.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+        
+        <!-- Carte 3 (Image fond-verre.jpg) -->
+        <article class="carte">
+          <img src="fond-verre.jpg" alt="Plateau fonds vert 44m²" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Studio fonds vert</h3>
+            <p>Plateau 44 m² pour incrustation et créations immersives.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+        
+        <!-- Carte 4 -->
+        <article class="carte">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=800&auto=format&fit=crop" alt="Mocap" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Motion Capture</h3>
+            <p>Capture de mouvement pour personnages et univers interactifs.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+        
+        <!-- Carte 5 (C'est ici qu'on met TA nouvelle image jeu-video.jpg) -->
+        <article class="carte">
+          <img src="jeu-video.jpg" alt="Manettes et accessoires de jeu vidéo" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Jeux vidéo</h3>
+            <p>Expériences mêlant technologie, direction artistique et storytelling.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+        
+        <!-- Carte 6 -->
+        <article class="carte">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?q=80&w=800&auto=format&fit=crop" alt="Son" class="img-haut" />
+          <div class="carte-contenu">
+            <h3>Création sonore</h3>
+            <p>Habillage sonore, musique originale et identité musicale.</p>
+            <a href="https://www.karukerastudio.com/studio-technologies" class="btn-carte">Découvrir l'expertise</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. FORMATS -->
+  <section class="formats" id="formats">
+    <div class="conteneur">
+      <p class="sur-titre">Formats · 04 univers</p>
+      <h2>Des formats conçus<br>pour vos usages.</h2>
+      
+      <div class="grille-formats">
+        <div class="format-item">
+          <span class="format-num"> · Corporate</span>
+          <h3>Entreprise & institutionnel</h3>
+          <p>Présentations, vidéos d'entreprise, prises de parole, contenus RH.</p>
+        </div>
+        <div class="format-item">
+          <span class="format-num"> · Broadcast & Média</span>
+          <h3>TV & édition</h3>
+          <p>Talk-shows, interviews, magazines, capsules, émissions.</p>
+        </div>
+        <div class="format-item">
+          <span class="format-num"> · Digital & Réseaux</span>
+          <h3>Contenus social media</h3>
+          <p>Formats YouTube, Instagram, TikTok, vidéos de lancement.</p>
+        </div>
+        <div class="format-item">
+          <span class="format-num"> · Artistique & Culturel</span>
+          <h3>Création & musique</h3>
+          <p>Clips, courts-métrages, performances, univers immersifs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. À PROPOS -->
+  <section class="apropos" id="apropos">
+    <div class="conteneur apropos-grille">
+      <div>
+        <p class="sur-titre">À propos · Qui sommes-nous</p>
+        <h2>Créer depuis<br>la Caraïbe, pour le monde.</h2>
+      </div>
+      <div>
+        <p>Karukera Studio est né de la volonté de créer en Guadeloupe un studio capable de réunir narration, image, son et technologies immersives dans une même vision.</p>
+        <p>Inspiré par « Karukera », nom ancien de la Guadeloupe, le studio puise dans la richesse culturelle du territoire pour développer des créations à forte identité.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. CONTACT / FOOTER -->
+  <footer class="contact" id="contact">
+    <div class="conteneur">
+      <p class="sur-titre">Contact · Démarrons</p>
+      <h2>Parlons de votre projet.</h2>
+      <p>Vous souhaitez réserver un studio, produire un contenu audiovisuel ou développer un décor virtuel ?</p>
+      <a href="https://www.karukerastudio.com" class="btn-principal" target="_blank" rel="noopener">Contacter le studio</a>
+    </div>
+  </footer>
+
+  <!-- BOUTON RETOUR EN HAUT (Ergonomie) -->
+  <a href="#accueil" class="btn-retour-haut" id="btn-retour-haut" aria-label="Retourner en haut de la page">↑</a>
+
+  <script src="main.js"></script>
+</body>
+</html>
