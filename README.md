@@ -1,7 +1,7 @@
 # Section « Nos expertises » – Karukera Studio (réinterprétation pédagogique)
 
-**Démo en ligne :** https://github.com/inesviscard-sys/karukera-expertises
-**Projet d'étude non officiel – réinterprétation pédagogique**
+**Démo en ligne :** https://karukera-studio-65c3c6.netlify.app
+
 
 ## Contexte
 Karukera Studio est un studio de production audiovisuelle basé en Guadeloupe (virtual production, fonds vert 44 m², motion capture, création sonore). J'ai choisi de refaire la section « Nos expertises » (6 cartes) pour corriger 3 défauts : des boutons qui n'apparaissent qu'au survol de la souris, une grille peu lisible sur mobile, et un contraste insuffisant sur les textes secondaires.
